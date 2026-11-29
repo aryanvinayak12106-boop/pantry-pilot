@@ -1,0 +1,8 @@
+.pantry-row{flex-wrap:wrap}
+.shopping-row>label{display:flex;align-items:center;gap:8px;flex:1;min-width:100px}
+.shopping-row>span{white-space:nowrap}
+.manual-shopping-item{display:flex;align-items:end;gap:10px;border-top:1px solid #eef0eb;padding-top:14px;margin-top:8px}
+.manual-shopping-item label{display:grid;gap:5px;flex:1;color:#778174;font-size:10px;font-weight:600}
+.manual-shopping-item input{width:100%;min-width:0;height:35px;border:1px solid #e6e9e2;border-radius:6px;padding:0 8px;color:#334131;font-size:11px}
+.manual-shopping-item .button{height:35px}
+@media(max-width:600px){.manual-shopping-item{flex-wrap:wrap}.manual-shopping-item label{min-width:30%}.shopping-row{flex-wrap:wrap;gap:8px}.pantry-row{gap:7px}.pantry-name{min-width:100px}}
